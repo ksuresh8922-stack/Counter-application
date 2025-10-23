@@ -1,1 +1,2 @@
-https://counterapplication-sk.netlify.app/"# Counter-application" 
+https://counterapplication-sk.netlify.app/
+"# Counter-application" 
